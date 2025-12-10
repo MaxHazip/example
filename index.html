@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <svg viewbox="0 0 100 100" class="profileSvg">
+        <defs>
+            <clipPath id="profileSvg_group">
+                <circle cx="50%" cy="30%" r="20%"></circle>
+                <circle cx="50%" cy="90%" r="40%"></circle>
+            </clipPath>
+        </defs>
+   
+        <rect width="100%" height="100%" fill="black" clip-path="url(#profileSvg_group)" class="profileSvg_rect"></rect>       
+    </svg>
+
+    <svg viewbox="0 0 100 100" class="searchSvg">
+        <g class="searchSvg_group" stroke="black" stroke-width="5px">
+            <circle cx="40%" cy="40%" r="20%" fill="None"></circle>
+            <line x1="53%" y1="53%" x2="80%" y2="80%"></line>
+        </g>            
+    </svg>
+
+    <svg viewbox="0 0 200 100" class="logoSvg">
+        <g class="logoSvg_group">
+            <circle cx="35%" cy="50%" r="30%" fill="#e60006"></circle>
+            <circle cx="65%" cy="50%" r="30%" fill="#f19a00"></circle>
+        </g>            
+    </svg>
+
+    <svg viewbox="0 0 100 100" class="downloadSvg">
+        <g class="downloadSvg_group">
+            <circle stroke="blue" r="20%" fill="None" stroke-width="3px" cx="50%" cy="50%"></circle>
+            <rect width="30%" height="20%" stroke="None" fill="white" x="40%" y="15%">
+                <animateTransform attributeName="transform" begin="0s" dur="2s" type="rotate" from="0 50 45" to="360 50 45" repeatCount="indefinite" />
+            </rect>
+        </g>            
+    </svg>
+
+</body>
+</html>

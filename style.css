@@ -1,0 +1,37 @@
+.profileSvg {
+    border: 5px solid black;
+    border-radius: 100%;
+    max-width: 10.42vw;
+    max-height: 18.52vh;
+}
+
+.profileSvg_rect:hover {
+    fill: red;
+    stroke: red;
+    transition: 0.5s;
+}
+
+.profileSvg_rect {
+    transition: 0.5s;
+}
+
+.searchSvg {
+    max-width: 10.42vw;
+    max-height: 18.52vh;
+}
+
+.logoSvg {
+    width: 20.42vw;
+    height: 18.52vh;
+    border: 5px solid black;
+}
+
+.downloadSvg {
+    width: 20.42vw;
+    height: 18.52vh;
+    border: 5px solid black;
+}
+
+.downloadSvg_group_rect {
+    border-radius: 50%;
+}
